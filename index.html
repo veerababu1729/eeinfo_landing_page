@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EE.iNfo - Get Your Resources</title>
+    <meta name="description" content="Join EE.iNfo to get exclusive resources and placement preparation materials.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-overlay"></div>
+
+    <main class="container">
+        <!-- Logo Section -->
+        <header class="logo-container">
+            <h1 class="logo"><span class="ee">EE</span><span class="info">.iNfo</span></h1>
+        </header>
+
+        <!-- Main Form Card -->
+        <section class="card glass-effect">
+            <div class="card-content">
+                <h2>Welcome to EE.iNfo</h2>
+                <p class="subtitle">Get your resources here.</p>
+
+                <form id="resourceForm">
+                    <div class="input-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter your mobile number" required
+                            pattern="[0-9]{10}">
+                    </div>
+
+                    <p class="disclaimer">
+                        Note: You will be redirected to our official WhatsApp channel with these details to access all
+                        docs and
+                        links you need.
+                    </p>
+
+                    <button type="submit" class="cta-button">
+                        Get My Resources
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            xmlns="https://l.instagram.com/?u=https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029Vathe9C7NoZz0cMZlw3C%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGndyX6kjULmf1BmnQQVj4Xng-y72Mcj1yttLwNp7l_tu7HnJqdAP8E0oHWQSw_aem_lL8Lr4immwsnIoLX0M7-JQ&e=AT3-TJsMc12q5_BRuAZLKXW2EWzAphRwe_VawqjDb5v3M-YX1uIQcIaNVwWMWoZNyaxbdxuEV9coeD779yJsWu7XXC870Qlc-SJOhBVNDJQ8BUQmAV42RMGtYw">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Placement Section -->
+        <section class="placement-section">
+            <p class="placement-text">"Are you preparing for Placements?"</p>
+            <button id="placementBtn" class="secondary-button">Yes</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,227 @@
+:root {
+    --primary-red: #FF0000;
+    --primary-red-hover: #cc0000;
+    --text-white: #ffffff;
+    --text-gray: #a0a0a0;
+    --bg-dark: #050508;
+    --bg-gradient-start: #0a0a12;
+    --bg-gradient-end: #141420;
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --font-main: 'Outfit', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Dynamic Background */
+.background-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 50% 0%, #2a0000 0%, var(--bg-dark) 60%);
+    z-index: -1;
+    opacity: 0.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Logo Styles */
+.logo-container {
+    margin-bottom: 10px;
+    animation: fadeInDown 0.8s ease-out;
+}
+
+.logo {
+    font-size: 4rem;
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1;
+    text-shadow: 0 10px 30px rgba(255, 0, 0, 0.3);
+}
+
+.logo .ee {
+    color: var(--primary-red);
+    display: inline-block;
+    /* 3D effect simulation */
+    text-shadow: 
+        1px 1px 0 #990000,
+        2px 2px 0 #990000,
+        3px 3px 0 #990000,
+        4px 4px 10px rgba(0,0,0,0.5);
+}
+
+.logo .info {
+    color: var(--text-white);
+}
+
+/* Glassmorphism Card */
+.card {
+    width: 100%;
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 40px 30px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    animation: fadeInUp 0.8s ease-out 0.2s backwards;
+}
+
+.card h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: var(--text-gray);
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+/* Form Styles */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: var(--text-gray);
+    font-weight: 500;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    color: var(--text-white);
+    font-family: var(--font-main);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--primary-red);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 0 4px rgba(255, 0, 0, 0.1);
+}
+
+.disclaimer {
+    font-size: 0.8rem;
+    color: var(--text-gray);
+    margin-bottom: 25px;
+    line-height: 1.5;
+    font-style: italic;
+}
+
+/* Buttons */
+.cta-button {
+    width: 100%;
+    padding: 16px;
+    background: var(--primary-red);
+    color: var(--text-white);
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-family: var(--font-main);
+}
+
+.cta-button:hover {
+    background: var(--primary-red-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(255, 0, 0, 0.3);
+}
+
+.cta-button:active {
+    transform: translateY(0);
+}
+
+/* Placement Section */
+.placement-section {
+    text-align: center;
+    animation: fadeInUp 0.8s ease-out 0.4s backwards;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--glass-border);
+    width: 100%;
+}
+
+.placement-text {
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.secondary-button {
+    background: transparent;
+    border: 1px solid var(--text-white);
+    color: var(--text-white);
+    padding: 10px 40px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: var(--font-main);
+}
+
+.secondary-button:hover {
+    background: var(--text-white);
+    color: var(--bg-dark);
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .logo { font-size: 3rem; }
+    .card { padding: 30px 20px; }
+}
